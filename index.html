@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Movie Explorer</title>
+  <meta name="description" content="A personal, non-commercial movie discovery project powered by TMDB." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">M</span> My Movie Explorer</a>
+    <a class="github" href="https://github.com/" target="_blank" rel="noreferrer">View source on GitHub ↗</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL PROJECT · NON-COMMERCIAL</p>
+        <h1>Find your next<br /><em>great story.</em></h1>
+        <p class="intro">A small movie discovery project for learning how to work with the TMDB API.</p>
+        <a class="button" href="#discover">Explore titles <span>↓</span></a>
+      </div>
+      <div class="poster-stack" aria-label="Featured movies">
+        <div class="poster poster-one">DUNE<br /><small>PART TWO</small></div>
+        <div class="poster poster-two">PAST<br /><small>LIVES</small></div>
+        <div class="poster poster-three">THE<br /><small>BATMAN</small></div>
+      </div>
+    </section>
+
+    <section id="discover" class="discover">
+      <div class="section-heading">
+        <div><p class="eyebrow">A TINY COLLECTION</p><h2>Popular right now</h2></div>
+        <span class="rule"></span>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-image dune">DUNE<br /><small>PART TWO</small></div><div><h3>Dune: Part Two</h3><p>Science fiction · 2024</p></div></article>
+        <article class="card"><div class="card-image past">PAST<br /><small>LIVES</small></div><div><h3>Past Lives</h3><p>Drama · 2023</p></div></article>
+        <article class="card"><div class="card-image batman">THE<br /><small>BATMAN</small></div><div><h3>The Batman</h3><p>Crime · 2022</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Built for personal learning with TMDB data.</span><span>© 2026 My Movie Explorer</span></footer>
+</body>
+</html>
