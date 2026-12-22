@@ -33,6 +33,12 @@
         <div><p class="eyebrow">A TINY COLLECTION</p><h2>Popular right now</h2></div>
         <span class="rule"></span>
       </div>
+      <form id="search-form" class="search-form">
+        <input id="api-key" type="password" autocomplete="off" placeholder="Paste your TMDB API key (v3)" aria-label="TMDB API key" />
+        <input id="query" type="search" placeholder="Search for a movie…" aria-label="Movie title" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="status" class="status">Enter your TMDB API key to search live movie data. It stays in this browser only.</p>
       <div class="cards">
         <article class="card"><div class="card-image dune">DUNE<br /><small>PART TWO</small></div><div><h3>Dune: Part Two</h3><p>Science fiction · 2024</p></div></article>
         <article class="card"><div class="card-image past">PAST<br /><small>LIVES</small></div><div><h3>Past Lives</h3><p>Drama · 2023</p></div></article>
@@ -42,5 +48,6 @@
   </main>
 
   <footer><span>Built for personal learning with TMDB data.</span><span>© 2026 My Movie Explorer</span></footer>
+  <script src="app.js"></script>
 </body>
 </html>

@@ -2,6 +2,8 @@
 
 A personal, non-commercial static demo site prepared for GitHub Pages. It is intended as the project URL for a personal TMDB API application.
 
+The page includes live movie search. Enter your TMDB API Key (v3) in the search box; it is stored only in your browser and is not included in this repository. Never put an access token directly in public source code.
+
 ## Publish with GitHub Pages
 
 1. Create a public GitHub repository, for example `my-movie-explorer`.
