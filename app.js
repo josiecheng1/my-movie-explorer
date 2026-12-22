@@ -14,7 +14,7 @@ form.addEventListener('submit', (event) => {
 
 async function loadPopular() {
   status.textContent = 'Loading popular movies from TMDB…'; status.className = 'status';
-  try { const data = await request('movie/popular?language=en-US&page=1'); renderResults(data.results || []); status.textContent = 'Popular movies · Live from TMDB'; }
+  try { const data = await request('movie/popular?language=en-US&page=1'); renderResults(data.results || []); renderHero(data.results || []); status.textContent = 'Popular movies · Live from TMDB'; }
   catch (error) { showError(error.message); }
 }
 async function searchMovies(query) {
@@ -25,6 +25,16 @@ async function searchMovies(query) {
 async function request(path) {
   const response = await fetch(`https://api.themoviedb.org/3/${path}&api_key=${TMDB_API_KEY}`);
   const data = await response.json(); if (!response.ok) throw new Error(data.status_message || 'TMDB request failed'); return data;
+}
+function renderHero(results) {
+  results.slice(0, 3).forEach((movie, index) => {
+    const card = document.querySelector(`[data-hero-card=\"${index}\"]`);
+    if (!card) return;
+    if (movie.poster_path) card.style.backgroundImage = `linear-gradient(180deg, transparent 38%, rgba(0,0,0,.82)), url('https://image.tmdb.org/t/p/w500${movie.poster_path}')`;
+    const title = card.querySelector('b'); const year = card.querySelector('small');
+    if (title) title.textContent = movie.title || '';
+    if (year) year.textContent = movie.release_date ? movie.release_date.slice(0, 4) : '';
+  });
 }
 function renderResults(results) {
   cards.innerHTML = '';
